@@ -1,6 +1,9 @@
 # Whoa-Scope
 This repository is a fork of the O-Scope software by [Bradley Minch](https://github.com/bminch/O-Scope). It includes several small tweaks and improvements over the original O-Scope software.
 
+# Hello Class of 2030!
+I made this when I was in ISIM last year. I don't expect to do any further development myself, but issues, PRs, and forks are welcome. If you have any questions about the software, feel free to ask me - it should be usable for all ISIM assignments except the blood pressure lab, which requires pre-loaded data I don't have access to. Good luck, have fun, yall'll do great!
+
 Themes|Tooltips|Settings 
 ---|---|---
 ![A screenshot of Whoa-Scope in shark theme](/docs-pics/whoascope-theme.png)|![A screenshot of Whoa-Scope's tooltips](/docs-pics/whoascope-tooltips.png)|![A screenshot of Whoa-Scope's settings menu](/docs-pics/whoascope-settings.png)
